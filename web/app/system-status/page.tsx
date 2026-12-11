@@ -49,7 +49,7 @@ export default function SystemStatusPage() {
         subtitle={`Live REST API & Database connectivity check (${getApiUrl()})`}
       />
 
-      {error && <Note tone="bad">{error}</Note>}
+      {error && <Note warn>{error}</Note>}
 
       <KpiRow
         items={[
